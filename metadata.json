@@ -1,0 +1,8 @@
+{
+  "name": "Copy of NutriScan AI",
+  "description": "A professional AI-powered food scanner that analyzes ingredients, macronutrients, and caloric content from images.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

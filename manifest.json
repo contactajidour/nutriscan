@@ -1,0 +1,22 @@
+{
+  "short_name": "NutriScan",
+  "name": "NutriScan AI",
+  "description": "Your intelligent nutrition companion.",
+  "icons": [
+    {
+      "src": "https://ui-avatars.com/api/?name=NS&background=10b981&color=fff&size=192&rounded=true",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://ui-avatars.com/api/?name=NS&background=10b981&color=fff&size=512&rounded=true",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a",
+  "orientation": "portrait"
+}
